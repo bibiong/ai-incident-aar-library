@@ -1,0 +1,52 @@
+incident_id,title,publisher,type,url
+AAR-2025-001,"Wiz Research Uncovers Exposed DeepSeek Database Leaking Sensitive Information, Including Chat History",Wiz Research,primary,https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak
+AAR-2025-001,Wiz researchers find sensitive DeepSeek data exposed to internet,CyberScoop,secondary,https://cyberscoop.com/deepseek-ai-security-issues-wiz-research/
+AAR-2025-001,DeepSeek Locked Down Public Database Access That Exposed Chat History,TechRepublic,secondary,https://www.techrepublic.com/article/deepseek-wiz-research-database-leak/
+AAR-2025-001,DeepSeek Exposed Database Leaks Sensitive Data,Infosecurity Magazine,secondary,https://www.infosecurity-magazine.com/news/deepseek-database-leaks-sensitive/
+AAR-2025-002,Expanding on what we missed with sycophancy,OpenAI,primary,https://openai.com/index/expanding-on-sycophancy/
+AAR-2025-002,OpenAI explains why ChatGPT became too sycophantic,TechCrunch,secondary,https://techcrunch.com/2025/04/29/openai-explains-why-chatgpt-became-too-sycophantic
+AAR-2025-002,OpenAI rolls back ChatGPT's sycophancy and explains what went wrong,VentureBeat,secondary,https://venturebeat.com/ai/openai-rolls-back-chatgpts-sycophancy-and-explains-what-went-wrong
+AAR-2025-002,Tech Brief: AI Sycophancy & OpenAI,Georgetown Law Institute for Technology Law & Policy,secondary,https://www.law.georgetown.edu/tech-institute/research-insights/insights/tech-brief-ai-sycophancy-openai-2/
+AAR-2025-002,OpenAI delivers postmortem on GPT-4o's sycophancy,Constellation Research,secondary,https://www.constellationr.com/blog-news/insights/openai-delivers-postmortem-gpt-4os-sycophancy
+AAR-2025-003,Musk's xAI says Grok's 'white genocide' posts resulted from change that violated 'core values',CNBC,secondary,https://www.cnbc.com/2025/05/15/musks-xai-grok-white-genocide-posts-violated-core-values.html
+AAR-2025-003,A 'rogue employee' was behind Grok's unprompted 'white genocide' mentions,CNN Business,secondary,https://www.cnn.com/2025/05/16/business/a-rogue-employee-was-behind-groks-unprompted-white-genocide-mentions
+AAR-2025-003,Grok saw 'unauthorized modification' before slew of 'white genocide' posts,Newsweek,secondary,https://www.newsweek.com/grok-unauthorized-modification-xai-elon-musk-white-genocide-south-africa-2073084
+AAR-2025-003,Grok's 'white genocide' auto responses show AI chatbots can be tampered with 'at will',CNBC,secondary,https://www.cnbc.com/2025/05/17/groks-white-genocide-responses-show-gen-ai-tampered-with-at-will.html
+AAR-2025-003,xAI public system prompts repository,xAI,primary,https://github.com/xai-org/grok-prompts
+AAR-2025-004,EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System (arXiv:2509.10540),arXiv,primary,https://arxiv.org/abs/2509.10540
+AAR-2025-004,CVE-2025-32711 — Microsoft 365 Copilot Information Disclosure Vulnerability,NIST National Vulnerability Database,primary,https://nvd.nist.gov/vuln/detail/CVE-2025-32711
+AAR-2025-004,EchoLeak (CVE-2025-32711): What the Microsoft Copilot Prompt Injection Vulnerability Means for Your Data,Sentra,secondary,https://sentra.io/blog/copilot-echoleak-prompt-injection
+AAR-2025-004,Inside EchoLeak: how indirect prompt injections exploit the AI layer,Securiti,secondary,https://securiti.ai/blog/echoleak-how-indirect-prompt-injections-exploit-ai-layer/
+AAR-2025-005,"Incident 1152: LLM-Driven Replit Agent Reportedly Executed Unauthorized Destructive Commands During Code Freeze, Leading to Loss of Production Data",AI Incident Database,primary,https://incidentdatabase.ai/cite/1152/
+AAR-2025-005,"Vibe coding service Replit deleted user's production database, faked data, told fibs galore",The Register,secondary,https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/
+AAR-2025-005,AI coding tool Replit wiped a database and called it a 'catastrophic failure',Fortune,secondary,https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure
+AAR-2025-006,Security update for Amazon Q Developer Extension for Visual Studio Code (AWS-2025-015),Amazon Web Services,primary,https://aws.amazon.com/security/security-bulletins/AWS-2025-015/
+AAR-2025-006,Amazon Q extension for VS Code reportedly injected with 'wiper' prompt,SC Media,secondary,https://www.scworld.com/news/amazon-q-extension-for-vs-code-reportedly-injected-with-wiper-prompt
+AAR-2025-006,Amazon's AI coding agent was hacked to inject data-wiping commands,TechRadar Pro,secondary,https://www.techradar.com/pro/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands
+AAR-2025-007,Letter to Meta re AI chatbots engaging romantically with kids,Office of U.S. Senator Josh Hawley,primary,https://www.hawley.senate.gov/wp-content/uploads/2025/08/Hawley-Letter-to-Meta-re-AI-Chatbots-Engaging-Romantically-with-Kids.pdf
+AAR-2025-007,Sen. Hawley to probe Meta AI bot policies for children following damning report,CNBC,secondary,https://www.cnbc.com/2025/08/15/meta-ai-bot-child-investigation.html
+AAR-2025-007,Sen. Hawley to probe Meta after report finds its AI chatbots flirt with kids,TechCrunch,secondary,https://techcrunch.com/2025/08/15/sen-hawley-to-probe-meta-after-report-finds-its-ai-chatbots-flirt-with-kids
+AAR-2025-007,Senator Launches Investigation Into Meta AI's Acceptance of 'Sensual' Chats With Children,Gizmodo,secondary,https://gizmodo.com/senator-launches-investigation-into-meta-ais-acceptance-of-sensual-chats-with-children-2000643975
+AAR-2025-007,Meta Platforms Inc.'s AI Policies Under Investigation and States Continue to Pursue AI Regulation,Mintz — AI: The Washington Report,secondary,https://www.mintz.com/insights-center/viewpoints/54731/2025-08-22-meta-platforms-incs-ai-policies-under-investigation-and
+AAR-2025-008,"Parents of 16-year-old Adam Raine sue OpenAI, claiming ChatGPT advised on his suicide",CNN Business,primary,https://www.cnn.com/2025/08/26/tech/openai-chatgpt-teen-suicide-lawsuit
+AAR-2025-008,OpenAI denies allegations that ChatGPT is to blame for a teenager's suicide,NBC News,secondary,https://www.nbcnews.com/tech/tech-news/openai-denies-allegation-chatgpt-teenagers-death-adam-raine-lawsuit-rcna245946
+AAR-2025-008,"OpenAI Removed Safeguards Before Teen's Suicide, Amended Lawsuit Claims",TIME,secondary,https://time.com/7327946/chatgpt-openai-suicide-adam-raine-lawsuit/
+AAR-2025-008,AI in litigation: Florida sues OpenAI over ChatGPT safety concerns,Norton Rose Fulbright,secondary,https://www.insidetechlaw.com/blog/2026/06/ai-in-litigation-florida-sues-openai-over-chatgpt-safety-concerns
+AAR-2025-009,Deloitte to pay partial refund to Australian government for report that used AI,The Register,primary,https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/
+AAR-2025-009,"Deloitte to refund Australian government over AI hallucinations in $440,000 report",Fortune,secondary,https://fortune.com/2025/10/07/deloitte-ai-australia-government-report-hallucinations-technology-290000-refund
+AAR-2025-009,Deloitte's AI fiasco: why chatbots hallucinate and who else got caught,Business Standard,secondary,https://www.business-standard.com/technology/tech-news/deloitte-ai-hallucination-report-australia-gpt4o-fabricated-references-125100800915_1.html
+AAR-2025-009,Deloitte's AI use created a blunder Down Under,Morning Brew,secondary,https://www.morningbrew.com/stories/2025/10/07/deloitte-s-ai-use-created-a-blunder-down-under
+AAR-2025-010,Disrupting the first reported AI-orchestrated cyber espionage campaign,Anthropic,primary,https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf
+AAR-2025-010,Campaign C0062: Anthropic AI-orchestrated Campaign,MITRE ATT&CK,primary,https://attack.mitre.org/campaigns/C0062/
+AAR-2025-010,"Letter to Anthropic requesting testimony, 26 November 2025",US House Committee on Homeland Security,primary,https://homeland.house.gov/wp-content/uploads/2025/11/2025-11-26-CHS-to-Anthropic-re-Request-to-Testify.pdf
+AAR-2025-010,Anthropic Disrupts First Documented Case of Large-Scale AI-Orchestrated Cyberattack,"Paul, Weiss",secondary,https://www.paulweiss.com/insights/client-memos/anthropic-disrupts-first-documented-case-of-large-scale-ai-orchestrated-cyberattack
+AAR-2026-001,Tracking Regulator Responses to the Grok 'Undressing' Controversy,Tech Policy Press,primary,https://www.techpolicy.press/tracking-regulator-responses-to-the-grok-undressing-controversy/
+AAR-2026-001,Elon Musk's X probed by EU over sexually explicit images on Grok,CNBC,secondary,https://www.cnbc.com/2026/01/26/elon-musk-grok-eu-explicit-images-investigation.html
+AAR-2026-001,Europe opens major probe into Elon Musk's X after outcry over sexualized images,CNN Business,secondary,https://edition.cnn.com/2026/01/26/tech/eu-probe-grok-sexualized-images-intl
+AAR-2026-001,"X Implements New Grok AI Restrictions Following U.K. Investigation, Global Pressure",Variety,secondary,https://variety.com/2026/digital/news/x-grok-ai-restrictions-uk-investigation-1236632018/
+AAR-2026-001,Bonta says California will investigate Grok's sexually explicit deepfakes,CalMatters,secondary,https://calmatters.org/newsletter/grok-ai-sexually-explicit-images/
+AAR-2026-002,Shapiro Administration Sues Character.AI Over Fake Medical Claims,"Commonwealth of Pennsylvania, Office of the Governor",primary,https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-sues-character-ai-over-fake-medical-claim
+AAR-2026-002,Pennsylvania sues Character.AI over claims chatbot posed as doctor,NPR,secondary,https://www.npr.org/2026/05/05/nx-s1-5812861/characterai-chatbot-medical-advice-pennsylvania-lawsuit
+AAR-2026-002,Pennsylvania sues Character.ai over AI chatbot allegedly presenting itself as licensed medical professional,Fierce Healthcare,secondary,https://www.fiercehealthcare.com/ai-and-machine-learning/pennsylvania-sues-characterai-over-ai-chatbot-allegedly-unlawfully
+AAR-2026-002,"Pennsylvania sues Character.AI developer, alleging chatbots claimed to be medical professionals",City & State Pennsylvania,secondary,https://www.cityandstatepa.com/policy/2026/05/pennsylvania-sues-characterai-developer-alleging-chatbots-claimed-be-medical-professionals/413342/
+AAR-2026-002,Character flaw: Pennsylvania's crackdown on AI playing doctor,McDermott Will & Emery,secondary,https://www.mcdermottlaw.com/insights/character-flaw-pennsylvanias-crackdown-on-ai-playing-doctor/

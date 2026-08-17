@@ -1,0 +1,80 @@
+name: weekly cadence
+
+# The habit, automated only in the parts that can be. The scan, the
+# verification and the writing are human work; this workflow makes sure the
+# week does not pass unnoticed and that the existing library still validates.
+
+on:
+  schedule:
+    - cron: "0 9 * * MON"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  revalidate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Re-validate the whole library
+        run: PYTHONPATH=src python -m aial.cli validate
+      - name: Print current statistics
+        run: PYTHONPATH=src python -m aial.cli stats
+
+  open-checklist:
+    needs: revalidate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open this week's review issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const week = new Date().toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Weekly incident review — week of ${week}`,
+              labels: ['weekly-cadence'],
+              body: [
+                '_Opened automatically. Full process: `docs/WEEKLY_CADENCE.md`._',
+                '',
+                '### 1. Scan',
+                '- [ ] Operator security bulletins and engineering blogs',
+                '- [ ] CVE / NVD for AI product identifiers',
+                '- [ ] Regulators: FTC, Ofcom, European Commission (DSA), eSafety, DPAs',
+                '- [ ] US state attorney general press offices',
+                '- [ ] Court dockets in matters already tracked here',
+                '- [ ] AI Incident Database, OECD AI Incidents Monitor',
+                '',
+                '### 2. Triage',
+                '- [ ] AI a proximate contributor, not merely present',
+                '- [ ] A real control question exists',
+                '',
+                '### 3. Verify — the step that must not be skipped',
+                '- [ ] Primary source located **before** any writing begins',
+                '- [ ] Specific numbers corroborated by two independent sources',
+                '- [ ] No source fails the disqualifying-signal test in `docs/SOURCING_STANDARDS.md`',
+                '',
+                '### 4. Write',
+                '- [ ] `make new TITLE="..."`',
+                '- [ ] Front matter completed from the closed vocabulary',
+                '- [ ] All nine sections written, including what went right',
+                '',
+                '### 5. Ship',
+                '- [ ] `make validate`',
+                '- [ ] `make reports`',
+                '- [ ] Committed with the incident id in the message',
+                '',
+                '### If nothing qualified this week',
+                '- [ ] Candidates and rejection reasons recorded in `incidents/_backlog.md`',
+                '',
+                '_A week with no qualifying incident is a valid outcome. A week with no record of the decision is not._'
+              ].join('\n')
+            });

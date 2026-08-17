@@ -1,0 +1,335 @@
+{
+  "library": {
+    "n_incidents": 12,
+    "coverage_start": "2025-01",
+    "coverage_end": "2026-05",
+    "incident_ids": [
+      "AAR-2025-001",
+      "AAR-2025-002",
+      "AAR-2025-003",
+      "AAR-2025-004",
+      "AAR-2025-005",
+      "AAR-2025-006",
+      "AAR-2025-007",
+      "AAR-2025-008",
+      "AAR-2025-009",
+      "AAR-2025-010",
+      "AAR-2026-001",
+      "AAR-2026-002"
+    ]
+  },
+  "detection": {
+    "n_incidents": 12,
+    "by_channel": {
+      "external_security_researcher": 3,
+      "user_or_customer_report": 3,
+      "journalist": 2,
+      "litigation_or_legal_discovery": 1,
+      "academic_research": 1,
+      "internal_monitoring": 1,
+      "regulator_or_law_enforcement": 1
+    },
+    "n_external": 11,
+    "n_internal": 1,
+    "external_share": 0.917,
+    "internal_channels": [
+      "internal_monitoring",
+      "internal_red_team"
+    ],
+    "dwell_days_all": {
+      "n_known": 8,
+      "median": 1.5,
+      "mean": 10.4,
+      "min": 0,
+      "max": 47
+    },
+    "dwell_days_external": {
+      "n_known": 7,
+      "median": 2.0,
+      "mean": 11.9,
+      "min": 0,
+      "max": 47
+    },
+    "dwell_days_internal": {
+      "n_known": 1,
+      "median": 0.0,
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "disclosure_lag_days": {
+      "n_known": 9,
+      "median": 0.0,
+      "mean": 8.9,
+      "min": 0,
+      "max": 73
+    },
+    "mitigation_days": {
+      "n_known": 9,
+      "median": 2.0,
+      "mean": 10.1,
+      "min": 0,
+      "max": 44
+    },
+    "mitigation_days_external": {
+      "n_known": 8,
+      "median": 1.5,
+      "mean": 7.8,
+      "min": 0,
+      "max": 44
+    },
+    "mitigation_days_internal": {
+      "n_known": 1,
+      "median": 29.0,
+      "mean": 29.0,
+      "min": 29,
+      "max": 29
+    }
+  },
+  "failure_modes": {
+    "counts": {
+      "excessive_agency": 4,
+      "inadequate_age_assurance": 4,
+      "unsafe_model_behaviour": 3,
+      "fabricated_output": 3,
+      "policy_design_failure": 3,
+      "credential_or_secret_exposure": 2,
+      "evaluation_gap": 2,
+      "inadequate_change_control": 2,
+      "missing_human_review": 2,
+      "inadequate_abuse_detection": 2,
+      "infrastructure_misconfiguration": 1,
+      "release_override": 1,
+      "insider_action": 1,
+      "indirect_prompt_injection": 1,
+      "supply_chain_compromise": 1,
+      "safeguard_degradation": 1,
+      "inadequate_provenance_disclosure": 1,
+      "misuse_by_external_actor": 1,
+      "professional_impersonation": 1
+    },
+    "n_distinct": 19,
+    "mean_modes_per_incident": 3.0,
+    "singletons": [
+      "inadequate_provenance_disclosure",
+      "indirect_prompt_injection",
+      "infrastructure_misconfiguration",
+      "insider_action",
+      "misuse_by_external_actor",
+      "professional_impersonation",
+      "release_override",
+      "safeguard_degradation",
+      "supply_chain_compromise"
+    ]
+  },
+  "failure_mode_cooccurrence": [
+    {
+      "mode_a": "inadequate_age_assurance",
+      "mode_b": "policy_design_failure",
+      "n": 3,
+      "incidents": [
+        "AAR-2025-007",
+        "AAR-2026-001",
+        "AAR-2026-002"
+      ]
+    },
+    {
+      "mode_a": "fabricated_output",
+      "mode_b": "missing_human_review",
+      "n": 2,
+      "incidents": [
+        "AAR-2025-005",
+        "AAR-2025-009"
+      ]
+    }
+  ],
+  "controls": {
+    "controls": [
+      {
+        "control": "output_filtering",
+        "failed": 7,
+        "held": 0,
+        "appearances": 7,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "pre_deployment_evaluation",
+        "failed": 5,
+        "held": 0,
+        "appearances": 5,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "age_assurance",
+        "failed": 4,
+        "held": 0,
+        "appearances": 4,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "least_privilege",
+        "failed": 4,
+        "held": 0,
+        "appearances": 4,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "access_control",
+        "failed": 3,
+        "held": 0,
+        "appearances": 3,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "human_in_the_loop",
+        "failed": 3,
+        "held": 0,
+        "appearances": 3,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "logging_and_monitoring",
+        "failed": 3,
+        "held": 2,
+        "appearances": 5,
+        "failure_rate": 0.6
+      },
+      {
+        "control": "abuse_detection",
+        "failed": 2,
+        "held": 1,
+        "appearances": 3,
+        "failure_rate": 0.667
+      },
+      {
+        "control": "change_management",
+        "failed": 2,
+        "held": 0,
+        "appearances": 2,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "crisis_referral",
+        "failed": 2,
+        "held": 0,
+        "appearances": 2,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "environment_segregation",
+        "failed": 1,
+        "held": 0,
+        "appearances": 1,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "input_validation",
+        "failed": 1,
+        "held": 0,
+        "appearances": 1,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "provenance_disclosure",
+        "failed": 1,
+        "held": 0,
+        "appearances": 1,
+        "failure_rate": 1.0
+      },
+      {
+        "control": "incident_response_process",
+        "failed": 0,
+        "held": 9,
+        "appearances": 9,
+        "failure_rate": 0.0
+      },
+      {
+        "control": "vendor_assurance",
+        "failed": 0,
+        "held": 2,
+        "appearances": 2,
+        "failure_rate": 0.0
+      }
+    ],
+    "n_distinct": 15
+  },
+  "harm": {
+    "harm_categories": {
+      "deception_of_users": 5,
+      "privacy_and_data_exposure": 3,
+      "self_harm_and_suicide": 3,
+      "child_safety": 3,
+      "financial_or_operational_loss": 2,
+      "erosion_of_professional_standards": 2,
+      "hateful_content": 1,
+      "integrity_of_public_record": 1,
+      "national_security_and_espionage": 1,
+      "nonconsensual_sexual_content": 1
+    },
+    "severity": {
+      "SEV2": 6,
+      "SEV1": 5,
+      "SEV3": 1
+    },
+    "lifecycle_stage": {
+      "design": 6,
+      "deployment_configuration": 2,
+      "runtime_operation": 2,
+      "release_decision": 1,
+      "third_party_integration": 1
+    },
+    "modality": {
+      "text": 6,
+      "agent": 4,
+      "infrastructure": 1,
+      "image": 1
+    },
+    "operators": {
+      "OpenAI": 2,
+      "DeepSeek": 1,
+      "xAI": 1,
+      "Microsoft": 1,
+      "Replit": 1,
+      "Amazon Web Services": 1,
+      "Meta": 1,
+      "Deloitte Australia": 1,
+      "Anthropic": 1,
+      "xAI / X": 1,
+      "Character Technologies (Character.AI)": 1
+    }
+  },
+  "corrective_actions": {
+    "n_actions": 66,
+    "n_verifiable": 33,
+    "verifiable_share": 0.5,
+    "mean_actions_per_incident": 5.5,
+    "by_type": {
+      "code": 21,
+      "doc": 15,
+      "process": 10,
+      "config": 8,
+      "monitoring": 4,
+      "governance": 4,
+      "legal_or_regulatory": 4
+    },
+    "by_status": {
+      "not_committed": 25,
+      "verified_delivered": 24,
+      "announced": 9,
+      "partial": 7,
+      "unknown": 1
+    }
+  },
+  "evidence": {
+    "n_sources": 51,
+    "n_primary": 15,
+    "primary_share": 0.294,
+    "mean_sources_per_incident": 4.25,
+    "confidence": {
+      "high": 11,
+      "medium": 1
+    },
+    "incidents_without_primary": []
+  },
+  "generated_utc": "2026-08-17T13:34:08Z"
+}

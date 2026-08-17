@@ -1,0 +1,355 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ai-incident-aar-library/incident.schema.json",
+  "title": "AI incident after-action review",
+  "description": "Front matter of an after-action review. Generated from src/aial/taxonomy.py by `aial run-all`; do not edit by hand. The authoritative validator is `aial validate`, which additionally enforces the sourcing standard and timeline consistency.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "operator",
+    "system",
+    "severity",
+    "lifecycle_stage",
+    "detection_channel",
+    "confidence",
+    "failure_modes",
+    "harm_categories",
+    "corrective_actions",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AAR-\\d{4}-\\d{3}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 10
+    },
+    "operator": {
+      "type": "string"
+    },
+    "system": {
+      "type": "string"
+    },
+    "modality": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "SEV1",
+        "SEV2",
+        "SEV3"
+      ],
+      "description": "Assigned by this library, not the operator."
+    },
+    "lifecycle_stage": {
+      "type": "string",
+      "enum": [
+        "data_and_training",
+        "deployment_configuration",
+        "design",
+        "evaluation",
+        "release_decision",
+        "runtime_operation",
+        "third_party_integration"
+      ],
+      "description": "Where the failure was introduced."
+    },
+    "detection_channel": {
+      "type": "string",
+      "enum": [
+        "academic_research",
+        "external_security_researcher",
+        "internal_monitoring",
+        "internal_red_team",
+        "journalist",
+        "litigation_or_legal_discovery",
+        "regulator_or_law_enforcement",
+        "user_or_customer_report"
+      ],
+      "description": "Who found it first."
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "high",
+        "low",
+        "medium"
+      ],
+      "description": "This library's confidence in its own account."
+    },
+    "date_start": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ISO date, or null where not publicly established. Never estimated."
+    },
+    "date_detected": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ISO date, or null where not publicly established. Never estimated."
+    },
+    "date_public": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ISO date, or null where not publicly established. Never estimated."
+    },
+    "date_mitigated": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ISO date, or null where not publicly established. Never estimated."
+    },
+    "failure_modes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "credential_or_secret_exposure",
+          "evaluation_gap",
+          "excessive_agency",
+          "fabricated_output",
+          "inadequate_abuse_detection",
+          "inadequate_age_assurance",
+          "inadequate_change_control",
+          "inadequate_provenance_disclosure",
+          "indirect_prompt_injection",
+          "infrastructure_misconfiguration",
+          "insider_action",
+          "missing_human_review",
+          "misuse_by_external_actor",
+          "policy_design_failure",
+          "professional_impersonation",
+          "release_override",
+          "safeguard_degradation",
+          "supply_chain_compromise",
+          "unsafe_model_behaviour"
+        ]
+      },
+      "description": "Mechanism, not outcome."
+    },
+    "harm_categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "child_safety",
+          "deception_of_users",
+          "erosion_of_professional_standards",
+          "financial_or_operational_loss",
+          "hateful_content",
+          "integrity_of_public_record",
+          "national_security_and_espionage",
+          "nonconsensual_sexual_content",
+          "privacy_and_data_exposure",
+          "self_harm_and_suicide"
+        ]
+      },
+      "description": "Outcome, not mechanism."
+    },
+    "controls_failed": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "enum": [
+          "abuse_detection",
+          "access_control",
+          "age_assurance",
+          "change_management",
+          "crisis_referral",
+          "environment_segregation",
+          "human_in_the_loop",
+          "incident_response_process",
+          "input_validation",
+          "least_privilege",
+          "logging_and_monitoring",
+          "output_filtering",
+          "pre_deployment_evaluation",
+          "provenance_disclosure",
+          "red_teaming",
+          "vendor_assurance"
+        ]
+      },
+      "description": "Controls that did not hold."
+    },
+    "controls_held": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "enum": [
+          "abuse_detection",
+          "access_control",
+          "age_assurance",
+          "change_management",
+          "crisis_referral",
+          "environment_segregation",
+          "human_in_the_loop",
+          "incident_response_process",
+          "input_validation",
+          "least_privilege",
+          "logging_and_monitoring",
+          "output_filtering",
+          "pre_deployment_evaluation",
+          "provenance_disclosure",
+          "red_teaming",
+          "vendor_assurance"
+        ]
+      },
+      "description": "Controls recorded as holding on positive evidence only."
+    },
+    "regulatory_response": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "corrective_actions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ref",
+          "action",
+          "type",
+          "owner",
+          "status"
+        ],
+        "properties": {
+          "ref": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "code",
+              "config",
+              "doc",
+              "governance",
+              "legal_or_regulatory",
+              "monitoring",
+              "process",
+              "training"
+            ],
+            "description": "How the action is delivered."
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "announced",
+              "not_committed",
+              "partial",
+              "unknown",
+              "verified_delivered"
+            ],
+            "description": "What is publicly known about delivery."
+          },
+          "verifiable": {
+            "type": "boolean",
+            "description": "True only where someone outside the organisation could establish whether the action was taken."
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 3,
+      "description": "Minimum three, of which at least one must be primary.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "publisher",
+          "url",
+          "type"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "secondary",
+              "tertiary"
+            ],
+            "description": "See docs/SOURCING_STANDARDS.md."
+          },
+          "accessed": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "ISO date, or null where not publicly established. Never estimated."
+          }
+        }
+      }
+    }
+  }
+}

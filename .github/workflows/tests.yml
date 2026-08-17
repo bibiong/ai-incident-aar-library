@@ -1,0 +1,28 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements.txt
+      - name: Unit and library tests
+        run: PYTHONPATH=src python -m pytest -q
+      - name: Validate every after-action review
+        run: PYTHONPATH=src python -m aial.cli validate
+      - name: Regenerate reports and check nothing drifted
+        run: |
+          PYTHONPATH=src python -m aial.cli run-all
+          git diff --exit-code -- reports incidents/INDEX.md docs/TAXONOMY.md \
+            || (echo "::error::Generated artefacts are stale. Run 'make reports' and commit." && exit 1)
